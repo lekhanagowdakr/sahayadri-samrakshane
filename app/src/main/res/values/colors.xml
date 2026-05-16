@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="forest_green_dark">#1B5E20</color>
+    <color name="forest_green">#2E7D32</color>
+    <color name="forest_green_light">#4CAF50</color>
+    <color name="forest_green_pale">#C8E6C9</color>
+    <color name="earth_brown">#5D4037</color>
+    <color name="earth_brown_light">#8D6E63</color>
+    <color name="white">#FFFFFF</color>
+    <color name="card_bg">#F9FBF9</color>
+    <color name="text_primary">#1B2E1B</color>
+    <color name="text_secondary">#5D8A5D</color>
+</resources>

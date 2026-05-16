@@ -1,0 +1,2 @@
+-keep class com.sahyadri.samrakshane.model.** { *; }
+-keepattributes *Annotation*

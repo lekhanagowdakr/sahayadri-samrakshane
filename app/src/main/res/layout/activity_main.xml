@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/card_bg"
+    android:gravity="center"
+    android:padding="24dp">
+
+    <ImageView
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:src="@android:drawable/ic_dialog_map"
+        android:tint="@color/forest_green" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Sahyadri Samrakshane"
+        android:textSize="24sp"
+        android:textColor="@color/forest_green_dark"
+        android:textStyle="bold"
+        android:layout_marginTop="12dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🌿 Protecting the Western Ghats"
+        android:textSize="14sp"
+        android:textColor="@color/text_secondary"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="40dp" />
+
+    <Button
+        android:id="@+id/btnReportAlert"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="🔥  Report Ecological Alert"
+        android:textSize="16sp"
+        android:backgroundTint="@color/forest_green"
+        android:layout_marginBottom="16dp" />
+
+    <Button
+        android:id="@+id/btnViewAlerts"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="📋  My Reports"
+        android:textSize="16sp"
+        android:backgroundTint="@color/earth_brown"
+        android:layout_marginBottom="16dp" />
+
+    <Button
+        android:id="@+id/btnEducation"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="🌱  Eco-Zone Tips"
+        android:textSize="16sp"
+        android:backgroundTint="@color/forest_green_dark" />
+
+</LinearLayout>
